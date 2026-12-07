@@ -112,7 +112,7 @@ Open a notebook and select the **CEOContext** kernel. Notebook relative paths de
 | `02_sentiment.ipynb`                        | Run the sentiment analysis                                                                                                         |
 | `03_regression.ipynb`                       | Produce descriptive comparisons, figures and passages for qualitative review for the sentiment analysisRun the regression analysis |
 | `04_extension_intercoder_reliability.ipynb` | Run the regression analysis                                                                                                        |
-| `05_extension_sentimen_analysis.ipynb`      | Produce descriptive comparisons, figures and passages for qualitative review for the sentiment analysis                            |
+| `05_extension_sentiment_analysis.ipynb`      | Produce descriptive comparisons, figures and passages for qualitative review for the sentiment analysis                            |
 | `06_extension_improvements.ipynb`    | Produce supplementary analyses                                                    |
 
 Run notebooks in order. After changes to source data or functions, restart the kernel and run the relevant notebooks from the beginning to avoid stale variables.
