@@ -8,7 +8,7 @@
 
 ## Project overview
 
-This master's thesis examines whether sentiment in official annual CEO communications is associated more strongly with the leadership context being discussed or with the company's national environment.
+This master's thesis examines whether model-estimated linguistic sentiment in annual corporate leadership communication is associated more strongly with the leadership context being discussed or with the country in which the company is based.
 
 ### Study scope and sources
 
